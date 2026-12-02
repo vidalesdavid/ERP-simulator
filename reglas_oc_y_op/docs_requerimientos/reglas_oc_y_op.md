@@ -1,4 +1,5 @@
 #Documento de Requerimientos - MRP (Órdenes de Compra y Producción)
+Luis David Vidales Ramirez
 
 1. Definición de Requerimientos Funcionales
 El sistema MRP debe gestionar los flujos de creación, seguimiento y cierre de Órdenes de Compra 
